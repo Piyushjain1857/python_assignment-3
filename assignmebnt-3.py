@@ -1,6 +1,13 @@
 # Q1. Difference between Method Overriding and Method Overloading
 
-'''Ans:- Method Overriding is between the parent and the child class. In this the child class redefines the method of parent class but the method and the parameter names are same where as in Method Overloading python doesn't support it like jawa and c++ does but similar activites can be performed using the default parameters or arguments and also in this the method names are same but there are different no. of parameters'''
+'''Ans:- Method Overriding is between the parent and the child class. In this the child class redefines the method of parent class but the method and the parameter names are same.
+    1. Method name must be same
+    2. Parameters should be same
+    3. Occurs between parent–child classes
+
+Method Overloading python doesn't support it like java and c++ does but similar activites can be performed using the default parameters or arguments and also in this the method names are same but there are different no. of parameters
+    1. Python does not support true overloading
+    2. Python simulates it using default parameters or *args. '''
 
 # Method Overriding
 class Animal:
